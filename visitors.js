@@ -6,11 +6,13 @@ const tokenKey='titmitxuehanyu.visitor-token.v2',cacheKey='titmitxuehanyu.visito
 let value=null,state='loading',busy=false;
 try{const saved=localStorage.getItem(cacheKey);if(saved!==null&&Number.isSafeInteger(Number(saved))&&Number(saved)>=0)value=Number(saved)}catch{}
 function paint(){
- const amount=document.querySelector('[data-visitor-count]'),status=document.querySelector('[data-visitor-state]'),retry=document.querySelector('[data-visitor-retry]');
- if(!amount||!status)return;
- amount.textContent=value===null?'—':value.toLocaleString('vi-VN');
- status.textContent=state==='ready'?'Tính từ khi bật thống kê · Ước tính':state==='loading'?(value===null?'Đang tải số liệu…':'Đang cập nhật số liệu…'):value===null?'Chưa kết nối được bộ đếm':'Số liệu gần nhất trên thiết bị này';
- if(retry){retry.hidden=state!=='error';retry.disabled=busy}
+ for(const meta of document.querySelectorAll('[data-visitor-meta]')){
+  const amount=meta.querySelector('[data-visitor-count]'),status=meta.querySelector('[data-visitor-state]'),retry=meta.querySelector('[data-visitor-retry]');
+  if(!amount||!status)continue;
+  amount.textContent=value===null?'—':value.toLocaleString('vi-VN');
+  status.textContent=state==='ready'?' (ước tính)':state==='loading'?(value===null?' (đang tải)':' (đang cập nhật)'):value===null?' (chưa tải được)':' (số gần nhất)';
+  if(retry){retry.hidden=state!=='error';retry.disabled=busy}
+ }
 }
 function getToken(){
  try{
