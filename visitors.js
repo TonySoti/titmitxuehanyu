@@ -1,8 +1,9 @@
-/* Shared, anonymous lifetime visitor estimate. No account or learner data is sent. */
+/* Shared anonymous page-load counter. A new identifier is generated per document load, and reused for retries. */
 (()=>{
 'use strict';
 const api='https://titmitxuehanyu.transparentseal512.chatgpt.site/api/visitors';
-const tokenKey='titmitxuehanyu.visitor-token.v2',cacheKey='titmitxuehanyu.visitor-total.v2';
+const cacheKey='titmitxuehanyu.visitor-total.v2';
+const pageToken=createPageToken();
 let value=null,state='loading',busy=false;
 try{const saved=localStorage.getItem(cacheKey);if(saved!==null&&Number.isSafeInteger(Number(saved))&&Number(saved)>=0)value=Number(saved)}catch{}
 function paint(){
@@ -10,19 +11,21 @@ function paint(){
   const amount=meta.querySelector('[data-visitor-count]'),status=meta.querySelector('[data-visitor-state]'),retry=meta.querySelector('[data-visitor-retry]');
   if(!amount||!status)continue;
   amount.textContent=value===null?'—':value.toLocaleString('vi-VN');
-  status.textContent=state==='ready'?' (ước tính)':state==='loading'?(value===null?' (đang tải)':' (đang cập nhật)'):value===null?' (chưa tải được)':' (số gần nhất)';
+  status.textContent=state==='ready'?'':state==='loading'?(value===null?' (đang tải)':' (đang cập nhật)'):value===null?' (chưa tải được)':' (số gần nhất)';
   if(retry){retry.hidden=state!=='error';retry.disabled=busy}
  }
 }
-function getToken(){
+function createPageToken(){
  try{
-  let token=localStorage.getItem(tokenKey);
-  if(!token){token=crypto.randomUUID();localStorage.setItem(tokenKey,token)}
-  return token;
+  if(typeof crypto.randomUUID==='function')return crypto.randomUUID();
+  const bytes=crypto.getRandomValues(new Uint8Array(16));
+  bytes[6]=(bytes[6]&15)|64;bytes[8]=(bytes[8]&63)|128;
+  const hex=Array.from(bytes,b=>b.toString(16).padStart(2,'0')).join('');
+  return hex.slice(0,8)+'-'+hex.slice(8,12)+'-'+hex.slice(12,16)+'-'+hex.slice(16,20)+'-'+hex.slice(20);
  }catch{return null}
 }
 async function request(){
- const token=getToken();
+ const token=pageToken;
  const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),12000);
  try{
   const res=await fetch(api,{method:token?'POST':'GET',...(token?{body:token,headers:{'Content-Type':'text/plain'}}:{}),cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer',signal:ctrl.signal});
