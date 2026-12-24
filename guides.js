@@ -130,7 +130,7 @@ Thanh nhẹ trong từ ghép|Nghe và nói các cụm 休息, 饺子, 面条儿,
 做饭|Cụm động từ|Nấu cơm/nấu ăn.|我不会做饭。|Tôi không biết nấu cơm.`,
 `Thời gian|Năm, tháng, ngày, thứ: đi từ lớn đến nhỏ, ngược với cách nói ngày/tháng/năm thông dụng ở Việt Nam.|二十三号十二月|十二月二十三号|Ngày 23 tháng 12.
 Hỏi ngày/thứ|几 đặt đúng chỗ cần thay bằng số; Chủ nhật là 星期天 hoặc 星期日, không phải 星期七 trong cách nói chuẩn phổ biến.|明天几星期？|明天星期几？|Ngày mai thứ mấy?
-会|会 chỉ kỹ năng. Muốn nói không biết làm thì dùng 不会.|我会不做饭。|我不会做饭。|Tôi không biết nấu cơm.
+会|会 chỉ kỹ năng. Muốn nói không biết làm thì dùng 不会.|我会不做饭。 (ý không biết nấu cơm)|我不会做饭。|Tôi không biết nấu cơm.
 Chính phản|会不会 = biết hay không biết; câu này không kèm 吗. Có hoặc không dùng 有没有 với 有.|你会不会做饭吗？|你会不会做饭？|Bạn biết nấu ăn không?
 Thời gian trong câu|Trạng ngữ thời gian ở đầu câu hoặc sau chủ ngữ, trước động từ. Câu ngày/thứ/tuổi có thể dùng vị ngữ danh từ không cần 是.|我休息星期天。|我星期天休息。|Tôi nghỉ Chủ nhật.
 Câu vị ngữ danh từ|Thời gian hoặc tuổi có thể làm vị ngữ trực tiếp: 今天星期五; 我弟弟十岁.|今天是星期五 (cũng đúng, nhưng tập mẫu không 是)|今天星期五。|Hôm nay thứ Sáu.`,
@@ -348,7 +348,7 @@ Bạn B|下雨了，我觉得有点儿冷。|Xiàyǔ le, wǒ juéde yǒudiǎnr l
 Bạn A|昨天也下雨了吗？|Zuótiān yě xiàyǔ le ma?|Hôm qua cũng mưa à?
 Bạn B|昨天没下雨，今天下雨了。|Zuótiān méi xiàyǔ, jīntiān xiàyǔ le.|Hôm qua không mưa, hôm nay mưa rồi.
 Bạn A|我们在家休息吧。|Wǒmen zài jiā xiūxi ba.|Chúng ta nghỉ ở nhà nhé.
-Bạn B|好的，我想喝一点儿热水。|Hǎo de, wǒ xiǎng hē yìdiǎnr rèshuǐ.|Được, tôi muốn uống chút nước ấm.`,
+Bạn B|好的，我想喝一点儿热水。|Hǎo de, wǒ xiǎng hē yìdiǎnr rèshuǐ.|Được, tôi muốn uống chút nước nóng.`,
 `“Tôi thấy hơi lạnh” là?|我觉得一点儿冷。|我觉得有点儿冷。|我有点儿觉得冷。|1|有点儿 đứng trước tính từ.
 Câu báo trời trở lạnh.|天冷了。|天了冷。|冷了天吗。|0|了 đứng cuối báo thay đổi.`,
 "下雨了, 下雪了 có thể đứng riêng|了 cuối câu thông báo tình huống mới|有点儿 + tính từ; 一点儿 + danh từ","Các ví dụ bệnh viện và thời tiết chỉ phục vụ học tiếng; phần này không tư vấn sức khỏe.");
@@ -388,13 +388,13 @@ guide("Hôm qua đã làm gì?","Bạn kể lại một ngày, nói đã xem phi
 "Phân biệt 了 động thái và 了 cuối câu; phủ định 没(有)|Dùng 都 và phân biệt 都不/不都; 有些/有的|Hiểu động từ ly hợp, trình tự và câu hỏi đã… chưa",
 `了 hay 了?|Trợ từ động thái và ngữ khí đều thường đọc nhẹ le. Ý nghĩa do vị trí và ngữ cảnh: 买了书 và 天冷了 khác nhau.|买了书、天冷了
 Phân biệt tri giác|看见 kànjiàn (nhìn thấy) và 听见 tīngjiàn (nghe thấy). 看 và 听 chỉ hành động nhìn/nghe, kết hợp 见 chỉ đạt kết quả nhận biết.|看、看见、听、听见
-Nhịp câu kể|Tách thời gian/ hành động hoàn thành/ đối tượng để người nghe dễ hiểu.|昨天我看了一个电影、他们都来了`,
+Nhịp câu kể|Tách thời gian/ hành động hoàn thành/ đối tượng để người nghe dễ hiểu.|昨天我看了一部电影、他们都来了`,
 "车",`了|Trợ từ|Sau động từ báo hành động đã thực hiện; cuối câu báo tình huống mới.|我买了两本书。|Tôi đã mua hai quyển sách.
 没|Phó từ|Phủ định sự việc chưa/không xảy ra; thường bỏ 了 động thái.|我昨天没看电影。|Hôm qua tôi không xem phim.
 都|Phó từ|Đều; vị trí với 不 làm thay đổi phạm vi phủ định.|我们都会写汉字。|Chúng tôi đều biết viết chữ Hán.
 有些 / 有的|Từ chỉ phạm vi|Một số; có người/cái này… cái khác…|有的贵，有的便宜。|Có cái đắt, có cái rẻ.
 开会|Động từ ly hợp|Có thể tách, ví dụ 开了一个会.|我开了一个会。|Tôi đã họp một cuộc.`,
-`了 động thái|了 sau động từ cho biết hành động được thực hiện/hoàn thành trong ngữ cảnh, không phải dấu hiệu thời quá khứ tuyệt đối. Với tân ngữ mới, số lượng làm câu đầy đủ.|我昨天看电影了一个。|我昨天看了一个电影。|Hôm qua tôi đã xem một bộ phim.
+`了 động thái|了 sau động từ cho biết hành động được thực hiện/hoàn thành trong ngữ cảnh, không phải dấu hiệu thời quá khứ tuyệt đối. Với tân ngữ mới, số lượng làm câu đầy đủ.|我昨天看电影了一个。|我昨天看了一部电影。|Hôm qua tôi đã xem một bộ phim.
 了 cuối câu|Báo sự thay đổi hoặc tình huống mới; có thể đứng cuối cả câu không có động từ hành động.|天了冷。|天冷了。|Trời lạnh rồi.
 不 và 没|不 thường phủ định thói quen/ý định; 没 phủ định hành động đã hoặc chưa xảy ra và không đi cùng 了 động thái trong mẫu này.|我昨天不去了商店。|我昨天没去商店。|Hôm qua tôi không đi cửa hàng.
 Hỏi đã… chưa|V + O + 了吗? Trả lời 吃了 hoặc 还没吃. Có thể dùng V了没有 khi hỏi đã làm chưa.|你吃了吗饭？|你吃饭了吗？|Bạn ăn cơm chưa?
